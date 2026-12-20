@@ -218,3 +218,7 @@ React 那边可以简单理解为：`setState` 就是"改数据"，数据一改�
 非常实用的东西，尤其对于复杂交互的网站——电商、旅行预订这类场景，确实很有价值。等于把自己的接口直接暴露给了 AI。
 
 当然，商业逻辑层面的考量，那是另一个话题了。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
